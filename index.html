@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>12 años volando · Visualización de datos personales</title>
+<style>
+  :root {
+    --tinta: #1d2330;
+    --suave: #5b6472;
+    --acento: #2e6fb5;
+    --fondo: #fbfaf7;
+    --linea: #e4e1da;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--fondo);
+    color: var(--tinta);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 18px;
+    line-height: 1.65;
+  }
+  header {
+    padding: 72px 24px 48px;
+    border-bottom: 1px solid var(--linea);
+  }
+  .contenedor { max-width: 860px; margin: 0 auto; }
+  .ancho { max-width: 1100px; margin: 0 auto; }
+  .etiqueta {
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 13px;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: var(--acento);
+    margin: 0 0 12px;
+  }
+  h1 {
+    font-size: clamp(36px, 6vw, 58px);
+    line-height: 1.1;
+    margin: 0 0 20px;
+  }
+  .bajada { font-size: 21px; color: var(--suave); margin: 0; }
+  .cifras {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 16px;
+    margin: 40px 0 0;
+    font-family: Helvetica, Arial, sans-serif;
+  }
+  .cifra { border-top: 3px solid var(--tinta); padding-top: 10px; }
+  .cifra b { display: block; font-size: 32px; line-height: 1.1; }
+  .cifra span { font-size: 14px; color: var(--suave); }
+  section { padding: 56px 24px; border-bottom: 1px solid var(--linea); }
+  h2 { font-size: clamp(26px, 4vw, 34px); line-height: 1.2; margin: 0 0 16px; }
+  .herramienta {
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 13px;
+    color: var(--suave);
+    margin: 0 0 8px;
+  }
+  .grafico { margin: 28px 0; background: #fff; border: 1px solid var(--linea); padding: 12px; }
+  .grafico img { display: block; width: 100%; height: auto; }
+  .nota { font-family: Helvetica, Arial, sans-serif; font-size: 14px; color: var(--suave); }
+  footer { padding: 40px 24px 64px; font-family: Helvetica, Arial, sans-serif; font-size: 14px; color: var(--suave); }
+  footer a { color: var(--acento); }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="contenedor">
+    <p class="etiqueta">Visualización de datos personales</p>
+    <h1>12 años volando</h1>
+    <p class="bajada">Desde 2014 registro cada vuelo que tomo en MyFlightradar24. Este trabajo usa ese registro para responder una pregunta simple: ¿qué dicen mis vuelos sobre cómo viajo?</p>
+    <div class="cifras">
+      <div class="cifra"><b>96</b><span>vuelos entre 2014 y 2026</span></div>
+      <div class="cifra"><b>254.706 km</b><span>6,4 vueltas al mundo</span></div>
+      <div class="cifra"><b>367 h</b><span>en el aire, más de 15 días</span></div>
+      <div class="cifra"><b>26</b><span>países</span></div>
+      <div class="cifra"><b>29</b><span>viajes distintos</span></div>
+    </div>
+  </div>
+</header>
+
+<!-- 1 · FLOURISH -->
+<section>
+  <div class="contenedor">
+    <p class="herramienta">1 · Flourish — mapa de conexiones</p>
+    <h2>¿Hasta dónde llegué volando desde Buenos Aires?</h2>
+    <p>Cada arco es una ruta que volé; el grosor indica cuántas veces la repetí y el color, el continente de destino. Casi todo sale de Buenos Aires, pero hay un viaje que se escapa del patrón: en 2019 crucé Estados Unidos, Japón, el Sudeste Asiático y Nueva Zelanda, y volví por Chile. Una vuelta al mundo completa.</p>
+  </div>
+  <div class="ancho grafico">
+    <div class="flourish-embed flourish-map" data-src="visualisation/31185939"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/31185939/thumbnail" width="100%" alt="Mapa de las rutas que volé entre 2014 y 2026" /></noscript></div>
+  </div>
+  <div class="contenedor">
+    <p class="nota">Pasá el mouse por cada arco para ver la ruta, la distancia y los años en que la volé.</p>
+  </div>
+</section>
+
+<!-- 2 · DATAWRAPPER -->
+<section>
+  <div class="contenedor">
+    <p class="herramienta">2 · Datawrapper — mapa de símbolos</p>
+    <h2>¿Por qué aeropuertos pasé más veces?</h2>
+    <p>El tamaño de cada círculo es la cantidad de despegues y aterrizajes en ese aeropuerto. Aeroparque y Ezeiza dominan, como es lógico, pero el tercer lugar es una sorpresa: <strong>Bariloche</strong>, con 14 pasadas. Volví en 2018, 2020, 2022, 2023, 2024, 2025 y 2026: es mi destino fijo. En los lugares donde me quedé, el mapa muestra además una imagen del lugar.</p>
+  </div>
+  <div class="ancho grafico">
+    <iframe title="¿Por qué aeropuertos pasé más veces?" aria-label="Symbol map" id="datawrapper-chart-xyHQZ" src="https://datawrapper.dwcdn.net/xyHQZ/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="403" data-external="1"></iframe><script type="text/javascript">(function(){function e(){window.addEventListener(`message`,function(e){if(e.data[`datawrapper-height`]!==void 0){var t=document.querySelectorAll(`iframe`);for(var n in e.data[`datawrapper-height`])for(var r=0,i;i=t[r];r++)if(i.contentWindow===e.source){var a=e.data[`datawrapper-height`][n]+`px`;i.style.height=a}}})}e()})();</script>
+  </div>
+</section>
+
+<!-- 3 · RAWGRAPHS -->
+<section>
+  <div class="contenedor">
+    <p class="herramienta">3 · RAWGraphs — diagrama alluvial</p>
+    <h2>¿Con qué aerolíneas vuelo y a dónde me llevan?</h2>
+    <p>Cada banda es un grupo de vuelos que pasa por tres etapas: el tipo de aerolínea, la aerolínea y el destino. LATAM y Aerolíneas Argentinas se reparten casi la mitad de mis vuelos. Las low cost aparecen tarde: <strong>24 de mis 26 vuelos low cost son de 2018 en adelante</strong>, cuando llegaron Flybondi y JetSMART a la Argentina, y casi todos son dentro del país. Europa y Asia, en cambio, siempre llegaron de la mano de aerolíneas tradicionales.</p>
+  </div>
+  <div class="ancho grafico">
+    <img src="3-alluvial_aerolineas.svg" alt="Diagrama alluvial: tipo de aerolínea, aerolínea y destino de mis 96 vuelos">
+  </div>
+</section>
+
+<!-- 4 · TABLEAU -->
+<section>
+  <div class="contenedor">
+    <p class="herramienta">4 · Tableau Public — barras apiladas</p>
+    <h2>¿Cuántos kilómetros volé por año?</h2>
+    <p>Las barras separan los kilómetros nacionales de los internacionales y muestran tres etapas. Hasta 2019, viajes largos y sobre todo internacionales, con el pico de 2019: 53.348 km en 17 vuelos. En 2020 y 2021, la pandemia: solo vuelos de cabotaje, con apenas 2.634 y 1.312 km. Desde 2022 los viajes son más cortos y más seguido dentro del país, con algún viaje internacional cada tanto.</p>
+  </div>
+  <div class="ancho grafico">
+    <div class='tableauPlaceholder' id='viz1796825657452' style='position: relative'><noscript><a href='#'><img alt='¿Cuántos kilómetros volé por año? ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;TP&#47;TPVuelos-Km&#47;Cuntoskilmetrosvolporao&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='TPVuelos-Km&#47;Cuntoskilmetrosvolporao' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;TP&#47;TPVuelos-Km&#47;Cuntoskilmetrosvolporao&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='es-ES' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1796825657452');                    var vizElement = divElement.getElementsByTagName('object')[0];                    vizElement.style.width='100%';vizElement.style.height=(divElement.offsetWidth*0.75)+'px';                    var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
+  </div>
+</section>
+
+<!-- CONCLUSIÓN -->
+<section>
+  <div class="contenedor">
+    <p class="herramienta">Conclusión</p>
+    <h2>¿Qué dicen mis vuelos sobre cómo viajo?</h2>
+    <p>Mirados juntos, los cuatro gráficos cuentan una misma historia en dos etapas. Hasta 2019 viajaba poco seguido pero lejos: Europa, Estados Unidos, Asia, siempre con aerolíneas tradicionales. La pandemia cortó esa etapa de golpe. Desde entonces vuelo más seguido pero más cerca, aprovechando las low cost para moverme dentro de la Argentina, con Bariloche como destino al que siempre vuelvo.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="contenedor">
+    <p><strong>Datos:</strong> registro personal de vuelos en MyFlightradar24 (96 vuelos, 2014–2026). Las distancias se calcularon en línea recta (ortodrómica) entre aeropuertos a partir de sus coordenadas. Se corrigieron a mano los nombres de algunas aerolíneas mal identificadas en la exportación.</p>
+    <p><strong>Fotos del mapa de aeropuertos:</strong> Wikimedia Commons, con licencias libres; el autor de cada foto figura en su tooltip.</p>
+    <p><strong>Herramientas:</strong> Flourish, Datawrapper, RAWGraphs y Tableau Public.</p>
+  </div>
+</footer>
+
+</body>
+</html>
